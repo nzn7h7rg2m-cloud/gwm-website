@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小花园 · 星苑之家生态瓶养护｜Grow with Me</title>
+<meta name="description" content="星苑之家生态瓶小花园：网纹草养护指南、分享成长照片、留下活动反馈、认识 Grow with Me。Starry Haven terrarium garden: Fittonia care guide, growth photos, workshop feedback and Grow with Me.">
+<meta name="theme-color" content="#F5ECD7">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://growwithme.sg/garden">
+<link rel="icon" href="assets/starry-haven-logo.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小花园 · 你的小花园，今天好吗？">
+<meta property="og:description" content="How is your little garden today? 星苑之家生态瓶养护 · Starry Haven terrarium care.">
+<meta property="og:url" content="https://growwithme.sg/garden">
+<meta property="og:image" content="https://growwithme.sg/garden/assets/terrarium-heart.jpg">
+<meta property="og:locale" content="zh_SG">
+<meta property="og:locale:alternate" content="en_SG">
+<style>
+:root{
+  /* 晶指定三色（2026-12-21）：暖米羊皮纸底 / 原木暖杏卡片 / 深林绿配暖金 */
+  --bg:#F1E6CE; --bg-top:#F5ECD7; --bg-bot:#EDE0C6; --bg2:#EADBBB;
+  --card:#E9D0A5; --wood-top:#EED9B4; --wood-bot:#E3C796; --wood-line:#C9A978;
+  --green:#2C5540; --green2:#3E624D; --green-soft:#E6D3AC;
+  --deep:#153A2B;
+  --ink:#153A2B; --ink2:#153A2B; --muted:#54452F;
+  --gold:#C9A978; --gold2:#7A5228; --ochre:#9B6B38; --line:#C9A978;
+  --cream:#F6EFE0; --gold-light:#D2B46C;
+  --wood:linear-gradient(160deg,var(--wood-top) 0%,var(--wood-bot) 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+.nw{white-space:nowrap}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,var(--bg-top) 0%,var(--bg-bot) 100%);background-repeat:no-repeat;color:var(--ink);
+  font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei","Noto Sans",system-ui,sans-serif;
+  font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Noto Serif",Georgia,"Noto Serif CJK SC",serif;font-style:italic}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green2);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+img{max-width:100%;height:auto;display:block}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green)}
+.brand img{width:46px;height:auto}
+.brand .bt{display:flex;flex-direction:column;line-height:1.25}
+.brand .bt b{font-family:"Noto Serif",Georgia,serif;font-weight:500;font-size:18px;letter-spacing:.14em}
+.brand .bt small{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.top nav{display:flex;gap:20px;font-size:14px;align-items:center}
+.top nav a{color:var(--muted);text-decoration:none}
+.top nav a:hover{color:var(--green)}
+.top nav a.home{color:var(--green);border:1px solid var(--wood-line);border-radius:999px;padding:4px 14px;background:var(--wood)}
+
+/* welcome */
+.welcome{text-align:center;padding:40px 0 8px}
+.theme{margin:0 0 18px;color:var(--ochre);font-size:14.5px;letter-spacing:.14em}
+.theme .en{display:block;letter-spacing:.02em;font-size:14.5px}
+.welcome h1{font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:46px;line-height:1.3;margin:0;color:var(--deep);letter-spacing:.04em}
+.welcome .h1-en{font-size:21px;color:var(--green);margin:8px 0 0}
+.welcome .art{width:min(320px,74vw);margin:26px auto 22px;border-radius:18px}
+.welcome .poem{font-family:"Noto Serif CJK SC",serif;font-size:20px;line-height:1.9;color:var(--ink2);margin:0}
+.welcome .poem-en{margin:6px 0 0;color:var(--muted);font-size:15.5px;line-height:1.7}
+.rule{width:64px;height:1px;background:var(--wood-line);margin:26px auto;border:0}
+.welcome .intro{font-family:"Noto Serif CJK SC",serif;font-size:17px;line-height:1.9;color:var(--ink2);margin:0}
+.welcome .intro-en{margin:8px auto 0;max-width:620px;color:var(--muted);font-size:14.5px;line-height:1.7}
+
+/* quick anchors */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:30px auto 0;max-width:860px}
+.quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:10px 8px;border:1px solid var(--wood-line);border-radius:16px;background:var(--wood);box-shadow:0 2px 0 rgba(153,116,66,.18);text-decoration:none;color:var(--deep);font-size:15px;line-height:1.4}
+.quick a:hover{border-color:var(--deep);filter:brightness(.98)}
+.quick a .en{font-size:12.5px;color:var(--muted)}
+.quick a .qi{font-size:20px;line-height:1.2}
+
+/* sections */
+section{padding:64px 0 0}
+.sec-head{text-align:center;margin-bottom:30px}
+.sec-kicker{font-size:13px;letter-spacing:.18em;color:var(--ochre);margin:0 0 8px}
+.sec-no{font-family:"Noto Serif",Georgia,serif;color:var(--ochre);letter-spacing:.1em;margin-right:8px}
+h2.sec{font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:30px;margin:0;color:var(--deep)}
+.sec-head .en{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.sec-head .lead{margin:10px auto 0;color:var(--muted);font-size:14.5px;max-width:600px}
+.sec-head .lead .en{display:block;font-size:13.5px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:9px 22px;border-radius:999px;text-decoration:none;font-size:15.5px;line-height:1.35;border:1px solid var(--green);margin-top:16px}
+.btn small{display:block;font-size:12px;opacity:.85;font-family:"Noto Serif",Georgia,serif;font-style:italic}
+.btn span{display:block;text-align:center}
+.btn-primary{background:var(--deep);color:var(--cream);border-color:var(--deep)}
+.btn-primary:hover{background:#1E4A38}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost:hover{background:rgba(201,169,120,.28)}
+
+/* care */
+.plant{text-align:center;margin:0 0 22px;color:var(--ink2)}
+.plant strong{font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:22px;color:var(--green)}
+.care{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.care li{display:grid;grid-template-columns:64px 1fr;gap:8px 18px;background:var(--wood);border:1px solid var(--wood-line);box-shadow:0 2px 0 rgba(153,116,66,.18);border-radius:16px;padding:22px 24px}
+.care .num{font-family:"Noto Serif",Georgia,serif;font-style:italic;font-size:26px;color:#7A5228;line-height:1.3}
+.care h3{margin:0 0 6px;font-size:19px;font-weight:600;color:var(--deep)}
+.care h3 .en{font-weight:400;color:var(--green);font-size:17px;margin-left:6px}
+.care p{margin:0}
+.care p.en{color:var(--muted);font-size:14.5px}
+.tips{margin-top:28px;background:rgba(238,217,180,.45);border:1px solid rgba(201,169,120,.7);border-radius:18px;padding:26px 28px}
+.tips h3{margin:0 0 14px;font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:20px;color:var(--ink2);text-align:center}
+.tips h3 .en{font-weight:400;color:var(--muted);font-size:15px;margin-left:6px}
+.tips dl{margin:0;display:grid;gap:14px}
+.tips dt{font-weight:600;color:var(--deep)}
+.tips dd{margin:2px 0 0}
+.tips dd .en{display:block;color:var(--muted);font-size:14px}
+.tips .later{margin:18px 0 0;text-align:center;font-size:13.5px;color:var(--muted)}
+.tips .later .en{display:block}
+
+/* together / three entries — 深林绿整幅区块，如养护卡反面 */
+#together{max-width:none;margin-top:64px;padding:60px max(24px,calc((100% - 912px)/2)) 68px;background:var(--deep);color:var(--cream)}
+#together .sec-kicker{color:var(--gold-light)}
+#together .sec-no{color:var(--gold-light)}
+#together h2.sec{color:var(--cream)}
+#together .sec-head .en{color:#D9D2BF}
+#together a:focus-visible{outline-color:var(--gold-light)}
+.journal{background:#1C4636;color:var(--cream);border:1px solid rgba(210,180,108,.45);border-radius:22px;padding:36px 32px;text-align:center;margin-bottom:22px}
+.journal h3{font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:30px;margin:0;color:var(--cream)}
+.journal .j-en{font-size:18px;color:var(--gold-light);margin:4px 0 18px}
+.journal table{margin:0 auto;border-collapse:collapse;text-align:left;font-size:15.5px}
+.journal td{padding:9px 14px;border-bottom:1px solid rgba(244,239,228,.16);vertical-align:top}
+.journal td:first-child{white-space:nowrap;color:var(--gold-light)}
+.journal .en{display:block;font-size:13.5px;opacity:.8}
+.entries{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.entry{display:flex;flex-direction:column;background:var(--wood);border:1px solid var(--wood-line);box-shadow:0 3px 0 rgba(0,0,0,.16);border-radius:18px;padding:26px 22px 24px;text-align:center}
+.entry .ico{font-size:32px;line-height:1;margin-bottom:12px}
+.entry h3{font-family:"Noto Serif CJK SC",serif;font-weight:500;font-size:21px;margin:0;color:var(--deep)}
+.entry .t-en{font-size:14px;color:var(--muted);margin:2px 0 10px}
+.tag{display:inline-block;max-width:100%;align-self:center;font-size:12.5px;border-radius:999px;padding:1px 12px;margin:0 0 12px;border:1px solid #9A7440;color:#6E4A22}
+.tag.free{border-color:var(--green2);color:var(--green)}
+.entry p{font-size:14.5px;margin:0 0 6px;color:var(--ink)}
+.entry p .en{display:block;color:var(--muted);font-size:13.5px}
+.entry .actions{margin-top:auto;padding-top:4px}
+.entry .alt{display:block;margin-top:10px;font-size:13.5px}
+.entry .note{font-size:12.5px;color:var(--muted);margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);text-align:left}
+.entry .note .en{display:block;margin-top:2px}
+
+/* discover */
+.discover{text-align:center;max-width:700px;margin:0 auto}
+.discover .intro{font-family:"Noto Serif CJK SC",serif;font-size:19px;line-height:1.9;color:var(--ink2);margin:0 0 8px}
+.discover .intro-en{color:var(--muted);font-size:15px;margin:0;line-height:1.7}
+.prog-links{list-style:none;padding:0;margin:28px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:700px}
+.prog-links a{display:block;padding:12px 10px;border:1px solid var(--wood-line);border-radius:14px;background:var(--wood);box-shadow:0 2px 0 rgba(153,116,66,.18);text-decoration:none;color:var(--deep);font-size:15px;line-height:1.4}
+.prog-links a:hover{border-color:var(--deep);filter:brightness(.98)}
+.prog-links .en{display:block;font-size:12.5px;color:var(--muted)}
+.links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.contact-mail{display:block;margin-top:22px;font-family:"Noto Serif",Georgia,serif;font-size:17px;text-decoration:none}
+.safe{font-size:13px;color:var(--muted);margin:8px 0 0}
+
+/* privacy */
+.privacy{margin-top:56px;border-top:1px solid var(--line);padding-top:26px;font-size:13.5px;color:var(--muted)}
+.privacy ul{margin:6px 0 0;padding-left:20px}
+.privacy li .en{display:block}
+
+footer{padding:44px 0 46px;text-align:center;color:#E3DCCB;font-size:14px;margin-top:56px;background:var(--deep);border-top:1px solid rgba(210,180,108,.4)}
+footer img{width:66px;margin:0 auto 14px;background:var(--bg-top);border-radius:14px;padding:7px 6px;box-sizing:border-box}
+footer .g{font-family:"Noto Serif",Georgia,serif;font-style:italic;color:var(--gold-light);font-size:16px}
+footer .credit{color:var(--gold-light)}
+footer .credit{display:block;margin-top:8px;font-size:13px}
+
+@media (max-width:760px){
+  .entries{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}
+  .quick{grid-template-columns:1fr 1fr}
+  .prog-links{grid-template-columns:1fr 1fr;max-width:440px}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  .top{padding-top:14px;gap:8px 12px}
+  .brand img{width:40px}
+  .brand .bt b{font-size:16px}
+  .brand .bt small{font-size:11px}
+  .top nav{gap:10px;font-size:13px}
+  .top nav a:not(.home){display:none}
+  .welcome{padding-top:30px}
+  .welcome h1{font-size:34px}
+  .welcome .h1-en{font-size:18px}
+  .welcome .poem{font-size:18px}
+  section{padding-top:52px}
+  h2.sec{font-size:26px}
+  .care li{grid-template-columns:44px 1fr;padding:18px 18px}
+  .tips{padding:22px 18px}
+  .journal{padding:30px 16px}
+  .journal h3{font-size:26px}
+  .journal table{font-size:14.5px}
+  .journal td{padding:8px 8px}
+}
+@media (max-width:640px){
+  #together{margin-top:52px;padding:46px 20px 54px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="/" aria-label="回到 Grow with Me 首页 · Back to Grow with Me home">
+    <img src="assets/starry-haven-logo.png" width="214" height="320" alt="星苑之家 Starry Haven">
+    <span class="bt"><b>GROW WITH ME</b><small>星苑之家 · <span class="nw">Starry Haven</span></small></span>
+  </a>
+  <nav aria-label="页面导航">
+    <a href="#care">养护指南</a>
+    <a href="#together">一起陪伴</a>
+    <a href="#discover">认识 GWM</a>
+    <a class="home" href="/">← 首页 <span lang="en">Home</span></a>
+  </nav>
+</header>
+
+<main>
+<section class="welcome wrap" aria-labelledby="welcome-title">
+  <p class="theme">一方小境，一段慢时光<span class="en" lang="en">A Little Garden, A Moment of Calm.</span></p>
+  <h1 id="welcome-title">你的小花园，<span class="nw">今天好吗？</span></h1>
+  <p class="h1-en en" lang="en">How is your little garden today?</p>
+  <picture>
+    <source srcset="assets/terrarium-heart.webp" type="image/webp">
+    <img class="art" src="assets/terrarium-heart.png" width="1098" height="1089" alt="心形玻璃瓶里的网纹草生态瓶 Heart-shaped glass terrarium with a Fittonia plant">
+  </picture>
+  <p class="poem">还记得我们一起种下的那棵网纹草吗？<br>它有没有悄悄长出一片新叶？</p>
+  <p class="poem-en en" lang="en">Remember the little Fittonia we planted together?<br>Has a new leaf quietly unfurled?</p>
+  <hr class="rule">
+  <p class="intro">一点泥土，一株小草，一双愿意慢下来的手。<br>我们一起，为一株小小的生命安一个家。<br>在照顾它的日子里，也许你会发现，自己也在悄悄成长。</p>
+  <p class="intro-en en" lang="en">A little soil, a small plant, and hands willing to slow down. Together, we make a home for a tiny life. In the days of caring for it, you may find that you, too, are quietly growing.</p>
+
+  <nav class="quick" aria-label="快捷入口 Quick links">
+    <a href="#care"><span class="qi" aria-hidden="true">🌱</span>照顾我的小花园<span class="en" lang="en">Plant Care</span></a>
+    <a href="#photos"><span class="qi" aria-hidden="true">📷</span>分享成长照片<span class="en" lang="en">Share a Photo</span></a>
+    <a href="#feedback"><span class="qi" aria-hidden="true">💌</span>留下今天感受<span class="en" lang="en">Share Your Thoughts</span></a>
+    <a href="#discover"><span class="qi" aria-hidden="true">⭐</span>认识 Grow with Me<span class="en" lang="en">Discover GWM</span></a>
+  </nav>
+</section>
+
+<!-- 01 Plant Care -->
+<section class="wrap" id="care" aria-labelledby="care-title">
+  <div class="sec-head">
+    <p class="sec-kicker"><span class="sec-no">01</span><span lang="en">Plant Care</span></p>
+    <h2 class="sec" id="care-title">照顾我的小花园 🌱</h2>
+    <span class="en" lang="en">Looking after my little garden</span>
+    <p class="lead">养护资料公开查阅，不需要注册。<span class="en" lang="en">Open to everyone, no sign-in or registration needed.</span></p>
+  </div>
+  <p class="plant">敞口生态瓶 · <strong>网纹草</strong> · <span class="en" lang="en">Open Terrarium · Fittonia</span></p>
+  <ol class="care">
+    <li>
+      <span class="num" aria-hidden="true">01</span>
+      <div>
+        <h3>光照 <span class="en" lang="en">Light</span></h3>
+        <p>放在明亮的地方，避开阳光直射。</p>
+        <p class="en" lang="en">Choose a bright spot away from direct sunlight.</p>
+      </div>
+    </li>
+    <li>
+      <span class="num" aria-hidden="true">02</span>
+      <div>
+        <h3>摸摸土 <span class="en" lang="en">Check the soil</span></h3>
+        <p>轻轻拨开彩沙。土还微湿，就先不用浇。</p>
+        <p class="en" lang="en">Gently move the sand aside. If the soil feels damp, wait before watering.</p>
+      </div>
+    </li>
+    <li>
+      <span class="num" aria-hidden="true">03</span>
+      <div>
+        <h3>少量浇水 <span class="en" lang="en">Water a little</span></h3>
+        <p>表土刚变干时，慢慢浇到微湿。别让瓶底积水。</p>
+        <p class="en" lang="en">When the soil surface starts to dry, water slowly until just moist. Don't let water pool at the bottom.</p>
+      </div>
+    </li>
+  </ol>
+
+  <div class="tips">
+    <h3>实用小贴士 <span class="en" lang="en">Little Tips</span></h3>
+    <dl>
+      <div>
+        <dt>网纹草垂下了头？</dt>
+        <dd>先摸摸土。如果土已经干了，少量浇水到微湿，再放回明亮、不直晒的地方，慢慢观察。<span class="en" lang="en">Fittonia drooping? Check the soil first. If it is dry, water a little until just moist, return it to a bright spot away from direct sun, and watch it gently.</span></dd>
+      </div>
+      <div>
+        <dt>叶片发黄了？</dt>
+        <dd>先看看瓶底有没有积水。如果有，先暂停浇水，等表土开始变干再少量浇。<span class="en" lang="en">Leaves turning yellow? Check whether water has pooled at the bottom. If so, pause watering and water a little only when the soil surface starts to dry.</span></dd>
+      </div>
+      <div>
+        <dt>瓶壁总是雾蒙蒙的？</dt>
+        <dd>把生态瓶放到通风、明亮的地方，浇水前记得先摸摸土。<span class="en" lang="en">Glass often misty? Move the terrarium to a bright, airy spot, and remember to check the soil before watering.</span></dd>
+      </div>
+    </dl>
+    <p class="later">更多植物与容器的养护指南，将陆续补充。<span class="en" lang="en">Care guides for more plants and containers will be added over time.</span></p>
+  </div>
+</section>
+
+<!-- 02 Growing together: three separate entrances -->
+<section class="wrap" id="together" aria-labelledby="together-title">
+  <div class="sec-head">
+    <p class="sec-kicker"><span class="sec-no">02</span><span lang="en">Growing Together</span></p>
+    <h2 class="sec" id="together-title">一起陪伴它长大</h2>
+    <span class="en" lang="en">Growing together</span>
+  </div>
+
+  <div class="journal" id="journal">
+    <h3>它还在长大。</h3>
+    <p class="j-en en" lang="en">It's still growing.</p>
+    <table>
+      <tr><td>第一天<span class="en" lang="en">Day 1</span></td><td>给我的小花园拍一张照片。<span class="en" lang="en">Take a photo of my little garden.</span></td></tr>
+      <tr><td>第七天<span class="en" lang="en">Day 7</span></td><td>我发现了什么变化？<span class="en" lang="en">What has changed?</span></td></tr>
+      <tr><td>第三十天<span class="en" lang="en">Day 30</span></td><td>它长出新叶了吗？<span class="en" lang="en">Has it grown a new leaf?</span></td></tr>
+      <tr><td>以后<span class="en" lang="en">Later</span></td><td>我想给张老师看看！<span class="en" lang="en">I'd like to show Ms Zhang!</span></td></tr>
+    </table>
+  </div>
+
+  <div class="entries">
+    <article class="entry" id="photos">
+      <div class="ico" aria-hidden="true">🌱</div>
+      <h3>我的植物长大了</h3>
+      <p class="t-en en" lang="en">My Plant Is Growing</p>
+      <span class="tag">照片上传表单需登录 Google · <span lang="en">Photo form needs Google sign-in</span></span>
+      <p>成长日记与照片分享：拍下你的小花园，分享它的变化。<span class="en" lang="en">Growth journal and photo sharing: take a photo of your little garden and share how it is changing.</span></p>
+      <div class="actions">
+        <!-- FORM-PHOTOS: 照片上传 Google Form 建好后，把下面 href 换成表单链接（上传文件需登录 Google 账号） -->
+        <a class="btn btn-ghost" data-form="photo" href="mailto:kuailetongnian.sg@gmail.com?subject=%E6%88%91%E7%9A%84%E6%A4%8D%E7%89%A9%E9%95%BF%E5%A4%A7%E4%BA%86%20%C2%B7%20My%20Plant%20Is%20Growing"><span>用邮件分享照片<small lang="en">Share a photo by email</small></span></a>
+        <p class="note" style="border:0;padding-top:8px;text-align:center">照片上传表单即将开放，现在可以先用邮件把照片发给张老师。<span class="en" lang="en">The photo upload form is coming soon. For now, you can email your photos to Ms Zhang.</span></p>
+      </div>
+      <p class="note">通过 Google 表单上传照片需要登录 Google 账号。照片默认仅供张老师查看，只有在您明确勾选授权后，才会公开展示。<br><span class="en" lang="en">Uploading photos through Google Forms needs a Google sign-in. Photos are seen only by Ms Zhang by default, and are shown publicly only if you clearly tick your consent.</span></p>
+    </article>
+
+    <article class="entry" id="feedback">
+      <div class="ico" aria-hidden="true">💌</div>
+      <h3>想对张老师说</h3>
+      <p class="t-en en" lang="en">Share Your Thoughts</p>
+      <span class="tag free">免登录 · 可匿名 · <span lang="en">No sign-in · Anonymous OK</span></span>
+      <p>工作坊反馈，约 1–2 分钟。<span class="en" lang="en">Workshop feedback, about 1–2 minutes.</span></p>
+      <div class="actions">
+        <!-- FORM-FEEDBACK: 当前接入已有的“工作坊体验反馈”中文 Google 表单（免登录、可匿名）；专属小花园反馈表建好后可替换 -->
+        <a class="btn btn-primary" data-form="feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSeVRUOEGkRiBXFnTxINRcH2vBQSYF3ugNV-5tTgRmSjX5nRJg/viewform" rel="noopener"><span>留下今天的感受<small lang="en">Share today's thoughts</small></span></a>
+        <a class="alt" href="https://docs.google.com/forms/d/e/1FAIpQLSdIoRQ2MOwVxEE_ANofNOc4d-dyNy3r4k0zgEfXo9afxZtccQ/viewform" rel="noopener" lang="en">English feedback form →</a>
+      </div>
+      <p class="note">不用登录，可以匿名填写，按活动场次记录。联系方式完全自愿。<br><span class="en" lang="en">No sign-in needed. You may answer anonymously. Responses are recorded by workshop session, and contact details are entirely optional.</span></p>
+    </article>
+
+    <article class="entry" id="next">
+      <div class="ico" aria-hidden="true">⭐</div>
+      <h3>下一次见</h3>
+      <p class="t-en en" lang="en">See You Next Time</p>
+      <span class="tag free">自愿留下 · <span lang="en">Entirely optional</span></span>
+      <p>了解 Grow with Me 后续工作坊，以及学校、社区与机构合作。<span class="en" lang="en">Hear about upcoming Grow with Me workshops, and partnerships with schools, communities and organisations.</span></p>
+      <div class="actions">
+        <!-- FORM-CONTACT: 自愿联系 Google Form 建好后，把下面 href 换成表单链接 -->
+        <a class="btn btn-ghost" data-form="contact" href="mailto:kuailetongnian.sg@gmail.com?subject=%E4%B8%8B%E4%B8%80%E6%AC%A1%E8%A7%81%20%C2%B7%20%E6%84%BF%E6%84%8F%E6%94%B6%E5%88%B0%E6%B4%BB%E5%8A%A8%E6%B6%88%E6%81%AF"><span>自愿留下联系方式<small lang="en">Leave your contact, if you wish</small></span></a>
+        <a class="alt" href="#discover">认识 Grow with Me <span lang="en">· Discover Grow with Me →</span></a>
+      </div>
+      <p class="note">联系方式完全自愿，与活动反馈分开，只用于您同意的用途；可随时撤回同意或要求停止通知。<br><span class="en" lang="en">Sharing contact details is entirely optional and kept separate from feedback. They are used only as you agree, and you may withdraw consent or stop updates at any time.</span></p>
+    </article>
+  </div>
+</section>
+
+<!-- 03 Discover -->
+<section class="wrap" id="discover" aria-labelledby="discover-title">
+  <div class="sec-head">
+    <p class="sec-kicker"><span class="sec-no">03</span><span lang="en">Discover Grow with Me</span></p>
+    <h2 class="sec" id="discover-title">认识 Grow with Me 与张老师 ⭐</h2>
+  </div>
+  <div class="discover">
+    <p class="intro">在星苑之家，我们珍惜每一次亲手尝试、认真观察和主动发现。<br>从一株植物，到一个问题，再到一次新的探索。<br>我们相信，成长需要时间，也需要有人愿意陪伴。</p>
+    <p class="intro-en en" lang="en">At Starry Haven, we cherish every hands-on attempt, every careful observation and every discovery. From a plant, to a question, to a new exploration. We believe growth takes time, and someone willing to walk alongside.</p>
+    <ul class="prog-links">
+      <li><a href="/#steam">STEAM 探索课程<span class="en" lang="en">STEAM Programme</span></a></li>
+      <li><a href="/#programmes">体验华文<span class="en" lang="en">Chinese Learning</span></a></li>
+      <li><a href="/#programmes">专属成长支持<span class="en" lang="en">NS</span></a></li>
+      <li><a href="/#programmes">工作坊<span class="en" lang="en">Workshops</span></a></li>
+      <li><a href="/#about">张老师与星苑之家<span class="en" lang="en">Ms Zhang &amp; Starry Haven</span></a></li>
+      <li><a href="mailto:kuailetongnian.sg@gmail.com?subject=%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2%20%C2%B7%20Partnership%20enquiry">合作咨询<span class="en" lang="en">Partnerships</span></a></li>
+    </ul>
+    <div class="links">
+      <a class="btn btn-primary" href="/"><span>回到 Grow with Me 首页<small lang="en">Visit the Grow with Me home page</small></span></a>
+      <a class="btn btn-ghost" href="mailto:kuailetongnian.sg@gmail.com?subject=%E5%B0%8F%E8%8A%B1%E5%9B%AD%E5%92%8C%E5%B7%A5%E4%BD%9C%E5%9D%8A%E5%92%A8%E8%AF%A2"><span>合作与咨询<small lang="en">Partnerships &amp; enquiries</small></span></a>
+    </div>
+    <a class="contact-mail" href="mailto:kuailetongnian.sg@gmail.com">kuailetongnian.sg@gmail.com</a>
+    <p class="safe">为保障安全，本页只提供邮箱联系。<br><span lang="en">For safety, this page offers email contact only.</span></p>
+  </div>
+
+  <div class="privacy">
+    <strong>隐私与资料说明 · <span lang="en">Privacy &amp; your information</span></strong>
+    <ul>
+      <li>养护指南公开查阅，无需注册。<span class="en" lang="en">The care guide is open to everyone, with no registration.</span></li>
+      <li>活动反馈、照片公开展示和接收后续活动通知，三项分开征得同意，由您自己决定。<span class="en" lang="en">Workshop feedback, public display of photos, and future activity updates are three separate choices, each yours to make.</span></li>
+      <li>儿童的资料与照片，由家长或监护人决定是否提交与公开。<span class="en" lang="en">Parents or guardians decide whether a child's details or photos are submitted or shown publicly.</span></li>
+      <li>如需撤回授权、删除资料或停止通知，随时发邮件至 <a href="mailto:kuailetongnian.sg@gmail.com?subject=%E6%92%A4%E5%9B%9E%E6%8E%88%E6%9D%83%E6%88%96%E5%88%A0%E9%99%A4%E8%B5%84%E6%96%99">kuailetongnian.sg@gmail.com</a>。<span class="en" lang="en">To withdraw consent, delete your information or stop updates, email kuailetongnian.sg@gmail.com at any time.</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/starry-haven-logo.png" width="214" height="320" alt="" aria-hidden="true">
+    <span class="g">Grow with Me</span> · <span class="nw">Starry Haven Education LLP</span><br>
+    它还在长大。 <span class="en" lang="en">It's still growing.</span>
+    <span class="credit">Designed with love by 晶, 暖 &amp; 真</span>
+  </div>
+</footer>
+
+</body>
+</html>
